@@ -1,0 +1,75 @@
+{
+ "context": {
+  "date": "2026-11-30",
+  "adr_pct": {
+   "INFY": 0.38,
+   "WIPRO": 1.84,
+   "HDFCBANK": 0.63,
+   "ICICIBANK": -0.58,
+   "DRREDDY": -1.5
+  },
+  "adr_vol_x": {
+   "INFY": 0.98,
+   "WIPRO": 0.92,
+   "HDFCBANK": 1.0,
+   "ICICIBANK": 0.78,
+   "DRREDDY": 0.71
+  },
+  "usdinr_pct": 0.23,
+  "brent_pct": -3.03,
+  "nifty_gap_pct": 0.7
+ },
+ "phase": "fade",
+ "stocks": {
+  "INFY": {
+   "regime": {
+    "regime": 0,
+    "name": "unclear",
+    "direction": null,
+    "why": "ADR +0.4% without a clear driver: no trade"
+   },
+   "first_hour_pct": 0.8613264427217882,
+   "decision": null
+  },
+  "WIPRO": {
+   "regime": {
+    "regime": 0,
+    "name": "unclear",
+    "direction": null,
+    "why": "ADR +1.8% without a clear driver: no trade"
+   },
+   "first_hour_pct": -0.2849740932642564,
+   "decision": null
+  },
+  "HDFCBANK": {
+   "regime": {
+    "regime": 0,
+    "name": "unclear",
+    "direction": null,
+    "why": "ADR +0.6% without a clear driver: no trade"
+   },
+   "first_hour_pct": 0.028868360277134464,
+   "decision": null
+  },
+  "ICICIBANK": {
+   "regime": {
+    "regime": 0,
+    "name": "unclear",
+    "direction": null,
+    "why": "ADR -0.6% without a clear driver: no trade"
+   },
+   "first_hour_pct": 0.6556160316675053,
+   "decision": null
+  },
+  "DRREDDY": {
+   "regime": {
+    "regime": 0,
+    "name": "unclear",
+    "direction": null,
+    "why": "ADR -1.5% without a clear driver: no trade"
+   },
+   "first_hour_pct": -1.2343906990096243,
+   "decision": null
+  }
+ }
+}
