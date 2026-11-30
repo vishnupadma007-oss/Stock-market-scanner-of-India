@@ -9,532 +9,684 @@
    "sd": 0.491,
    "news": "",
    "results": false,
-   "why": "market +0.54%"
+   "why": "market +0.54%",
+   "preopen_gap_pct": 0.46,
+   "label": "as expected"
   },
   "HDFCBANK": {
    "expected_gap_pct": 0.57,
    "sd": 0.517,
    "news": "",
    "results": false,
-   "why": "market +0.57%; US-listed shares +0.6%"
+   "why": "market +0.57%; US-listed shares +0.6%",
+   "preopen_gap_pct": 1.25,
+   "label": "priced in"
   },
   "ICICIBANK": {
    "expected_gap_pct": 0.44,
    "sd": 0.401,
    "news": "",
    "results": false,
-   "why": "market +0.44%; US-listed shares -0.6%"
+   "why": "market +0.44%; US-listed shares -0.6%",
+   "preopen_gap_pct": 1.1,
+   "label": "priced in"
   },
   "INFY": {
    "expected_gap_pct": 0.44,
    "sd": 0.709,
    "news": "",
    "results": false,
-   "why": "market +0.44%; US-listed shares +0.4%"
+   "why": "market +0.44%; US-listed shares +0.4%",
+   "preopen_gap_pct": 1.19,
+   "label": "priced in"
   },
   "TCS": {
    "expected_gap_pct": 0.48,
    "sd": 0.725,
    "news": "",
    "results": false,
-   "why": "market +0.48%"
+   "why": "market +0.48%",
+   "preopen_gap_pct": 0.52,
+   "label": "priced in"
   },
   "SBIN": {
    "expected_gap_pct": 0.64,
    "sd": 0.413,
    "news": "",
    "results": false,
-   "why": "market +0.64%"
+   "why": "market +0.64%",
+   "preopen_gap_pct": 0.1,
+   "label": "under-reacted"
   },
   "AXISBANK": {
    "expected_gap_pct": 0.52,
    "sd": 0.604,
    "news": "",
    "results": false,
-   "why": "market +0.52%"
+   "why": "market +0.52%",
+   "preopen_gap_pct": 0.72,
+   "label": "priced in"
   },
   "KOTAKBANK": {
    "expected_gap_pct": 0.42,
    "sd": 0.648,
    "news": "",
    "results": false,
-   "why": "market +0.42%"
+   "why": "market +0.42%",
+   "preopen_gap_pct": 0.6,
+   "label": "priced in"
   },
   "BHARTIARTL": {
    "expected_gap_pct": 0.48,
    "sd": 0.56,
    "news": "",
    "results": false,
-   "why": "market +0.48%"
+   "why": "market +0.48%",
+   "preopen_gap_pct": 0.96,
+   "label": "priced in"
   },
   "LT": {
    "expected_gap_pct": 0.72,
    "sd": 0.512,
    "news": "",
    "results": false,
-   "why": "market +0.72%"
+   "why": "market +0.72%",
+   "preopen_gap_pct": 0.09,
+   "label": "under-reacted"
   },
   "ITC": {
    "expected_gap_pct": 0.39,
    "sd": 0.457,
    "news": "",
    "results": false,
-   "why": "market +0.39%"
+   "why": "market +0.39%",
+   "preopen_gap_pct": -0.49,
+   "label": "opposite"
   },
   "HINDUNILVR": {
    "expected_gap_pct": 0.34,
    "sd": 0.456,
    "news": "",
    "results": false,
-   "why": "market +0.34%"
+   "why": "market +0.34%",
+   "preopen_gap_pct": 0.6,
+   "label": "priced in"
   },
   "BAJFINANCE": {
    "expected_gap_pct": 0.62,
    "sd": 0.722,
    "news": "",
    "results": false,
-   "why": "market +0.62%"
+   "why": "market +0.62%",
+   "preopen_gap_pct": 1.3,
+   "label": "priced in"
   },
   "BAJAJFINSV": {
    "expected_gap_pct": 0.56,
    "sd": 0.442,
    "news": "",
    "results": false,
-   "why": "market +0.56%"
+   "why": "market +0.56%",
+   "preopen_gap_pct": 0.32,
+   "label": "as expected"
   },
   "MARUTI": {
    "expected_gap_pct": 0.64,
    "sd": 0.484,
    "news": "",
    "results": false,
-   "why": "market +0.64%"
+   "why": "market +0.64%",
+   "preopen_gap_pct": 0.01,
+   "label": "under-reacted"
   },
   "M&M": {
    "expected_gap_pct": 0.76,
    "sd": 0.684,
    "news": "",
    "results": false,
-   "why": "market +0.76%"
+   "why": "market +0.76%",
+   "preopen_gap_pct": 1.53,
+   "label": "priced in"
   },
   "SUNPHARMA": {
    "expected_gap_pct": 0.33,
    "sd": 0.661,
    "news": "",
    "results": false,
-   "why": "market +0.33%"
+   "why": "market +0.33%",
+   "preopen_gap_pct": 0.74,
+   "label": "priced in"
   },
   "TITAN": {
    "expected_gap_pct": 0.41,
    "sd": 0.513,
    "news": "",
    "results": false,
-   "why": "market +0.41%"
+   "why": "market +0.41%",
+   "preopen_gap_pct": 0.14,
+   "label": "under-reacted"
   },
   "ULTRACEMCO": {
    "expected_gap_pct": 0.48,
    "sd": 0.517,
    "news": "",
    "results": false,
-   "why": "market +0.48%"
+   "why": "market +0.48%",
+   "preopen_gap_pct": 0.96,
+   "label": "priced in"
   },
   "WIPRO": {
    "expected_gap_pct": 0.78,
    "sd": 0.821,
    "news": "",
    "results": false,
-   "why": "market +0.78%; US-listed shares +1.8%"
+   "why": "market +0.78%; US-listed shares +1.8%",
+   "preopen_gap_pct": 0.99,
+   "label": "priced in"
   },
   "HCLTECH": {
    "expected_gap_pct": 0.55,
    "sd": 0.788,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.48,
+   "label": "as expected"
   },
   "TECHM": {
    "expected_gap_pct": 0.55,
    "sd": 0.737,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.55,
+   "label": "priced in"
   },
   "PERSISTENT": {
    "expected_gap_pct": 0.61,
    "sd": 0.871,
    "news": "",
    "results": false,
-   "why": "market +0.61%"
+   "why": "market +0.61%",
+   "preopen_gap_pct": -0.32,
+   "label": "opposite"
   },
   "COFORGE": {
    "expected_gap_pct": 0.87,
    "sd": 0.998,
    "news": "",
    "results": false,
-   "why": "market +0.87%"
+   "why": "market +0.87%",
+   "preopen_gap_pct": 1.76,
+   "label": "priced in"
   },
   "MPHASIS": {
    "expected_gap_pct": 0.69,
    "sd": 0.899,
    "news": "",
    "results": false,
-   "why": "market +0.69%"
+   "why": "market +0.69%",
+   "preopen_gap_pct": 0.28,
+   "label": "under-reacted"
   },
   "ADANIENT": {
    "expected_gap_pct": 0.79,
    "sd": 0.774,
    "news": "",
    "results": false,
-   "why": "market +0.79%"
+   "why": "market +0.79%",
+   "preopen_gap_pct": 0.37,
+   "label": "under-reacted"
   },
   "ADANIPORTS": {
    "expected_gap_pct": 0.83,
    "sd": 0.778,
    "news": "",
    "results": false,
-   "why": "market +0.83%"
+   "why": "market +0.83%",
+   "preopen_gap_pct": 0.96,
+   "label": "priced in"
   },
   "TATASTEEL": {
    "expected_gap_pct": 0.69,
    "sd": 0.594,
    "news": "down 79%",
    "results": false,
-   "why": "market +0.69%"
+   "why": "market +0.69%",
+   "preopen_gap_pct": 1.74,
+   "label": "priced in"
   },
   "JSWSTEEL": {
    "expected_gap_pct": 0.52,
    "sd": 0.606,
    "news": "",
    "results": false,
-   "why": "market +0.52%"
+   "why": "market +0.52%",
+   "preopen_gap_pct": 0.66,
+   "label": "priced in"
   },
   "HINDALCO": {
    "expected_gap_pct": 0.55,
    "sd": 0.794,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": -0.54,
+   "label": "opposite"
   },
   "VEDL": {
    "expected_gap_pct": 0.74,
    "sd": 0.746,
    "news": "",
    "results": false,
-   "why": "market +0.74%"
+   "why": "market +0.74%",
+   "preopen_gap_pct": 1.48,
+   "label": "priced in"
   },
   "SAIL": {
    "expected_gap_pct": 0.64,
    "sd": 0.613,
    "news": "",
    "results": false,
-   "why": "market +0.64%"
+   "why": "market +0.64%",
+   "preopen_gap_pct": 0.64,
+   "label": "priced in"
   },
   "NMDC": {
    "expected_gap_pct": 0.71,
    "sd": 0.582,
    "news": "",
    "results": false,
-   "why": "market +0.71%"
+   "why": "market +0.71%",
+   "preopen_gap_pct": 1.03,
+   "label": "priced in"
   },
   "NATIONALUM": {
    "expected_gap_pct": 0.57,
    "sd": 0.991,
    "news": "",
    "results": false,
-   "why": "market +0.57%"
+   "why": "market +0.57%",
+   "preopen_gap_pct": -0.54,
+   "label": "opposite"
   },
   "ONGC": {
    "expected_gap_pct": -0.01,
    "sd": 0.758,
    "news": "down 69%",
    "results": false,
-   "why": "market -0.01%; oil -0.34% (Brent -3.5%)"
+   "why": "market -0.01%; oil -0.34% (Brent -3.5%)",
+   "preopen_gap_pct": 0.0,
+   "label": "as expected"
   },
   "NTPC": {
    "expected_gap_pct": 0.43,
    "sd": 0.455,
    "news": "",
    "results": false,
-   "why": "market +0.43%"
+   "why": "market +0.43%",
+   "preopen_gap_pct": 0.03,
+   "label": "under-reacted"
   },
   "POWERGRID": {
    "expected_gap_pct": 0.4,
    "sd": 0.61,
    "news": "",
    "results": false,
-   "why": "market +0.40%"
+   "why": "market +0.40%",
+   "preopen_gap_pct": 0.67,
+   "label": "priced in"
   },
   "COALINDIA": {
    "expected_gap_pct": 0.34,
    "sd": 0.605,
    "news": "",
    "results": false,
-   "why": "market +0.34%"
+   "why": "market +0.34%",
+   "preopen_gap_pct": 0.0,
+   "label": "under-reacted"
   },
   "BPCL": {
    "expected_gap_pct": 0.94,
    "sd": 0.697,
    "news": "",
    "results": false,
-   "why": "market +0.94%"
+   "why": "market +0.94%",
+   "preopen_gap_pct": 1.12,
+   "label": "priced in"
   },
   "IOC": {
    "expected_gap_pct": 0.85,
    "sd": 0.622,
    "news": "",
    "results": false,
-   "why": "market +0.85%"
+   "why": "market +0.85%",
+   "preopen_gap_pct": 0.01,
+   "label": "under-reacted"
   },
   "GAIL": {
    "expected_gap_pct": 0.53,
    "sd": 0.67,
    "news": "",
    "results": false,
-   "why": "market +0.53%"
+   "why": "market +0.53%",
+   "preopen_gap_pct": 0.0,
+   "label": "under-reacted"
   },
   "TATAPOWER": {
    "expected_gap_pct": 0.54,
    "sd": 0.63,
    "news": "",
    "results": false,
-   "why": "market +0.54%"
+   "why": "market +0.54%",
+   "preopen_gap_pct": 0.92,
+   "label": "priced in"
   },
   "DLF": {
    "expected_gap_pct": 0.72,
    "sd": 0.554,
    "news": "",
    "results": false,
-   "why": "market +0.72%"
+   "why": "market +0.72%",
+   "preopen_gap_pct": 0.25,
+   "label": "under-reacted"
   },
   "INDUSINDBK": {
    "expected_gap_pct": 0.42,
    "sd": 0.81,
    "news": "",
    "results": false,
-   "why": "market +0.42%"
+   "why": "market +0.42%",
+   "preopen_gap_pct": 0.79,
+   "label": "priced in"
   },
   "BANKBARODA": {
    "expected_gap_pct": 0.58,
    "sd": 0.546,
    "news": "",
    "results": false,
-   "why": "market +0.58%"
+   "why": "market +0.58%",
+   "preopen_gap_pct": 0.04,
+   "label": "under-reacted"
   },
   "PNB": {
    "expected_gap_pct": 0.63,
    "sd": 0.493,
    "news": "",
    "results": false,
-   "why": "market +0.63%"
+   "why": "market +0.63%",
+   "preopen_gap_pct": 0.31,
+   "label": "under-reacted"
   },
   "CANBK": {
    "expected_gap_pct": 0.77,
    "sd": 0.516,
    "news": "",
    "results": false,
-   "why": "market +0.77%"
+   "why": "market +0.77%",
+   "preopen_gap_pct": 0.56,
+   "label": "as expected"
   },
   "IDFCFIRSTB": {
    "expected_gap_pct": 0.59,
    "sd": 0.766,
    "news": "",
    "results": false,
-   "why": "market +0.59%"
+   "why": "market +0.59%",
+   "preopen_gap_pct": 0.23,
+   "label": "under-reacted"
   },
   "FEDERALBNK": {
    "expected_gap_pct": 0.54,
    "sd": 0.501,
    "news": "",
    "results": false,
-   "why": "market +0.54%"
+   "why": "market +0.54%",
+   "preopen_gap_pct": 1.39,
+   "label": "priced in"
   },
   "AUBANK": {
    "expected_gap_pct": 0.55,
    "sd": 0.804,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.41,
+   "label": "as expected"
   },
   "SHRIRAMFIN": {
    "expected_gap_pct": 0.86,
    "sd": 0.695,
    "news": "",
    "results": false,
-   "why": "market +0.86%"
+   "why": "market +0.86%",
+   "preopen_gap_pct": 0.99,
+   "label": "priced in"
   },
   "CHOLAFIN": {
    "expected_gap_pct": 0.79,
    "sd": 0.757,
    "news": "",
    "results": false,
-   "why": "market +0.79%"
+   "why": "market +0.79%",
+   "preopen_gap_pct": 0.03,
+   "label": "under-reacted"
   },
   "MUTHOOTFIN": {
    "expected_gap_pct": 0.66,
    "sd": 1.028,
    "news": "",
    "results": false,
-   "why": "market +0.66%"
+   "why": "market +0.66%",
+   "preopen_gap_pct": 1.21,
+   "label": "priced in"
   },
   "RECLTD": {
    "expected_gap_pct": 0.66,
    "sd": 0.538,
    "news": "",
    "results": false,
-   "why": "market +0.66%"
+   "why": "market +0.66%",
+   "preopen_gap_pct": 0.34,
+   "label": "as expected"
   },
   "PFC": {
    "expected_gap_pct": 0.68,
    "sd": 0.518,
    "news": "",
    "results": false,
-   "why": "market +0.68%"
+   "why": "market +0.68%",
+   "preopen_gap_pct": 0.06,
+   "label": "under-reacted"
   },
   "BEL": {
    "expected_gap_pct": 0.55,
    "sd": 0.566,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.62,
+   "label": "priced in"
   },
   "HAL": {
    "expected_gap_pct": 0.55,
    "sd": 0.688,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.06,
+   "label": "under-reacted"
   },
   "BHEL": {
    "expected_gap_pct": 0.64,
    "sd": 0.706,
    "news": "",
    "results": false,
-   "why": "market +0.64%"
+   "why": "market +0.64%",
+   "preopen_gap_pct": 0.58,
+   "label": "as expected"
   },
   "TRENT": {
    "expected_gap_pct": 0.69,
    "sd": 0.906,
    "news": "",
    "results": false,
-   "why": "market +0.69%"
+   "why": "market +0.69%",
+   "preopen_gap_pct": 0.37,
+   "label": "as expected"
   },
   "ETERNAL": {
    "expected_gap_pct": 0.63,
    "sd": 1.045,
    "news": "",
    "results": false,
-   "why": "market +0.63%"
+   "why": "market +0.63%",
+   "preopen_gap_pct": 0.62,
+   "label": "as expected"
   },
   "PAYTM": {
    "expected_gap_pct": 0.63,
    "sd": 0.883,
    "news": "",
    "results": false,
-   "why": "market +0.63%"
+   "why": "market +0.63%",
+   "preopen_gap_pct": 0.8,
+   "label": "priced in"
   },
   "POLICYBZR": {
    "expected_gap_pct": 0.58,
    "sd": 0.918,
    "news": "",
    "results": false,
-   "why": "market +0.58%"
+   "why": "market +0.58%",
+   "preopen_gap_pct": 0.72,
+   "label": "priced in"
   },
   "DIXON": {
    "expected_gap_pct": 0.82,
    "sd": 0.647,
    "news": "",
    "results": false,
-   "why": "market +0.82%"
+   "why": "market +0.82%",
+   "preopen_gap_pct": 1.23,
+   "label": "priced in"
   },
   "CIPLA": {
    "expected_gap_pct": 0.29,
    "sd": 0.521,
    "news": "",
    "results": false,
-   "why": "market +0.29%"
+   "why": "market +0.29%",
+   "preopen_gap_pct": 0.01,
+   "label": "as expected"
   },
   "DRREDDY": {
    "expected_gap_pct": 0.06,
    "sd": 0.707,
    "news": "",
    "results": false,
-   "why": "market +0.06%; US-listed shares -1.5%"
+   "why": "market +0.06%; US-listed shares -1.5%",
+   "preopen_gap_pct": 0.0,
+   "label": "as expected"
   },
   "DIVISLAB": {
    "expected_gap_pct": 0.4,
    "sd": 0.752,
    "news": "",
    "results": false,
-   "why": "market +0.40%"
+   "why": "market +0.40%",
+   "preopen_gap_pct": 0.35,
+   "label": "as expected"
   },
   "LUPIN": {
    "expected_gap_pct": 0.48,
    "sd": 0.666,
    "news": "",
    "results": false,
-   "why": "market +0.48%"
+   "why": "market +0.48%",
+   "preopen_gap_pct": 1.14,
+   "label": "priced in"
   },
   "APOLLOHOSP": {
    "expected_gap_pct": 0.28,
    "sd": 0.596,
    "news": "",
    "results": false,
-   "why": "market +0.28%"
+   "why": "market +0.28%",
+   "preopen_gap_pct": 0.62,
+   "label": "news-driven gap"
   },
   "EICHERMOT": {
    "expected_gap_pct": 0.55,
    "sd": 0.585,
    "news": "",
    "results": false,
-   "why": "market +0.55%"
+   "why": "market +0.55%",
+   "preopen_gap_pct": 0.58,
+   "label": "priced in"
   },
   "HEROMOTOCO": {
    "expected_gap_pct": 0.67,
    "sd": 0.533,
    "news": "",
    "results": false,
-   "why": "market +0.67%"
+   "why": "market +0.67%",
+   "preopen_gap_pct": 0.84,
+   "label": "priced in"
   },
   "BAJAJ-AUTO": {
    "expected_gap_pct": 0.61,
    "sd": 0.48,
    "news": "",
    "results": false,
-   "why": "market +0.61%"
+   "why": "market +0.61%",
+   "preopen_gap_pct": 1.1,
+   "label": "priced in"
   },
   "TVSMOTOR": {
    "expected_gap_pct": 0.67,
    "sd": 0.52,
    "news": "",
    "results": false,
-   "why": "market +0.67%"
+   "why": "market +0.67%",
+   "preopen_gap_pct": 0.22,
+   "label": "under-reacted"
   },
   "ASIANPAINT": {
    "expected_gap_pct": 0.69,
    "sd": 0.577,
    "news": "",
    "results": false,
-   "why": "market +0.69%"
+   "why": "market +0.69%",
+   "preopen_gap_pct": -0.1,
+   "label": "under-reacted"
   },
   "NESTLEIND": {
    "expected_gap_pct": 0.33,
    "sd": 0.471,
    "news": "",
    "results": false,
-   "why": "market +0.33%"
+   "why": "market +0.33%",
+   "preopen_gap_pct": -0.91,
+   "label": "opposite"
   },
   "BRITANNIA": {
    "expected_gap_pct": 0.38,
    "sd": 0.604,
    "news": "",
    "results": false,
-   "why": "market +0.38%"
+   "why": "market +0.38%",
+   "preopen_gap_pct": -0.1,
+   "label": "under-reacted"
   },
   "GRASIM": {
    "expected_gap_pct": 0.42,
    "sd": 0.473,
    "news": "",
    "results": false,
-   "why": "market +0.42%"
+   "why": "market +0.42%",
+   "preopen_gap_pct": -0.74,
+   "label": "opposite"
   }
  }
 }
