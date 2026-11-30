@@ -1,0 +1,762 @@
+{
+ "COFORGE": {
+  "iep": 0,
+  "gap_pct": 1.76,
+  "prev_close": 2071,
+  "volume": 0,
+  "buy_qty": 39654.0,
+  "sell_qty": 91265.0,
+  "buy_sell_ratio": 0.43,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "TATASTEEL": {
+  "iep": 0,
+  "gap_pct": 1.74,
+  "prev_close": 163.94,
+  "volume": 0,
+  "buy_qty": 1369468.0,
+  "sell_qty": 2311199.0,
+  "buy_sell_ratio": 0.59,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "M&M": {
+  "iep": 0,
+  "gap_pct": 1.53,
+  "prev_close": 3450,
+  "volume": 0,
+  "buy_qty": 27123.0,
+  "sell_qty": 55638.0,
+  "buy_sell_ratio": 0.49,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "VEDL": {
+  "iep": 0,
+  "gap_pct": 1.48,
+  "prev_close": 245.31,
+  "volume": 0,
+  "buy_qty": 226393.0,
+  "sell_qty": 306486.0,
+  "buy_sell_ratio": 0.74,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "FEDERALBNK": {
+  "iep": 0,
+  "gap_pct": 1.39,
+  "prev_close": 360,
+  "volume": 0,
+  "buy_qty": 61771.0,
+  "sell_qty": 194549.0,
+  "buy_sell_ratio": 0.32,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BAJFINANCE": {
+  "iep": 0,
+  "gap_pct": 1.3,
+  "prev_close": 1080,
+  "volume": 0,
+  "buy_qty": 83565.0,
+  "sell_qty": 138969.0,
+  "buy_sell_ratio": 0.6,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HDFCBANK": {
+  "iep": 0,
+  "gap_pct": 1.25,
+  "prev_close": 857.25,
+  "volume": 0,
+  "buy_qty": 973112.0,
+  "sell_qty": 1538602.0,
+  "buy_sell_ratio": 0.63,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "DIXON": {
+  "iep": 0,
+  "gap_pct": 1.23,
+  "prev_close": 13138,
+  "volume": 0,
+  "buy_qty": 3882.0,
+  "sell_qty": 6744.0,
+  "buy_sell_ratio": 0.58,
+  "time": "30-Nov-2026 09:07:37"
+ },
+ "MUTHOOTFIN": {
+  "iep": 0,
+  "gap_pct": 1.21,
+  "prev_close": 2609.5,
+  "volume": 0,
+  "buy_qty": 23790.0,
+  "sell_qty": 16436.0,
+  "buy_sell_ratio": 1.45,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "INFY": {
+  "iep": 0,
+  "gap_pct": 1.19,
+  "prev_close": 1151.3,
+  "volume": 0,
+  "buy_qty": 139226.0,
+  "sell_qty": 225893.0,
+  "buy_sell_ratio": 0.62,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "LUPIN": {
+  "iep": 0,
+  "gap_pct": 1.14,
+  "prev_close": 2016,
+  "volume": 0,
+  "buy_qty": 16501.0,
+  "sell_qty": 21606.0,
+  "buy_sell_ratio": 0.76,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BPCL": {
+  "iep": 0,
+  "gap_pct": 1.12,
+  "prev_close": 308.55,
+  "volume": 0,
+  "buy_qty": 111413.0,
+  "sell_qty": 260727.0,
+  "buy_sell_ratio": 0.43,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BAJAJ-AUTO": {
+  "iep": 0,
+  "gap_pct": 1.1,
+  "prev_close": 10485,
+  "volume": 0,
+  "buy_qty": 4440.0,
+  "sell_qty": 6408.0,
+  "buy_sell_ratio": 0.69,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "ICICIBANK": {
+  "iep": 0,
+  "gap_pct": 1.1,
+  "prev_close": 1593.4,
+  "volume": 0,
+  "buy_qty": 416541.0,
+  "sell_qty": 554475.0,
+  "buy_sell_ratio": 0.75,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "NMDC": {
+  "iep": 0,
+  "gap_pct": 1.03,
+  "prev_close": 67.96,
+  "volume": 0,
+  "buy_qty": 447363.0,
+  "sell_qty": 1018982.0,
+  "buy_sell_ratio": 0.44,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "SHRIRAMFIN": {
+  "iep": 0,
+  "gap_pct": 0.99,
+  "prev_close": 923.5,
+  "volume": 0,
+  "buy_qty": 150966.0,
+  "sell_qty": 257230.0,
+  "buy_sell_ratio": 0.59,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "WIPRO": {
+  "iep": 0,
+  "gap_pct": 0.99,
+  "prev_close": 192.1,
+  "volume": 0,
+  "buy_qty": 161646.0,
+  "sell_qty": 523420.0,
+  "buy_sell_ratio": 0.31,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ADANIPORTS": {
+  "iep": 0,
+  "gap_pct": 0.96,
+  "prev_close": 1880,
+  "volume": 0,
+  "buy_qty": 21657.0,
+  "sell_qty": 36806.0,
+  "buy_sell_ratio": 0.59,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BHARTIARTL": {
+  "iep": 0,
+  "gap_pct": 0.96,
+  "prev_close": 2067.9,
+  "volume": 0,
+  "buy_qty": 196767.0,
+  "sell_qty": 259510.0,
+  "buy_sell_ratio": 0.76,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ULTRACEMCO": {
+  "iep": 0,
+  "gap_pct": 0.96,
+  "prev_close": 12578,
+  "volume": 0,
+  "buy_qty": 2557.0,
+  "sell_qty": 4741.0,
+  "buy_sell_ratio": 0.54,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "TATAPOWER": {
+  "iep": 0,
+  "gap_pct": 0.92,
+  "prev_close": 320.05,
+  "volume": 0,
+  "buy_qty": 103449.0,
+  "sell_qty": 139308.0,
+  "buy_sell_ratio": 0.74,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HEROMOTOCO": {
+  "iep": 0,
+  "gap_pct": 0.84,
+  "prev_close": 5701,
+  "volume": 0,
+  "buy_qty": 4645.0,
+  "sell_qty": 7958.0,
+  "buy_sell_ratio": 0.58,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "PAYTM": {
+  "iep": 0,
+  "gap_pct": 0.8,
+  "prev_close": 1741.9,
+  "volume": 0,
+  "buy_qty": 16249.0,
+  "sell_qty": 46317.0,
+  "buy_sell_ratio": 0.35,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "INDUSINDBK": {
+  "iep": 0,
+  "gap_pct": 0.79,
+  "prev_close": 958.4,
+  "volume": 0,
+  "buy_qty": 20430.0,
+  "sell_qty": 36435.0,
+  "buy_sell_ratio": 0.56,
+  "time": "30-Nov-2026 09:07:37"
+ },
+ "SUNPHARMA": {
+  "iep": 0,
+  "gap_pct": 0.74,
+  "prev_close": 1899.9,
+  "volume": 0,
+  "buy_qty": 10411.0,
+  "sell_qty": 23316.0,
+  "buy_sell_ratio": 0.45,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "AXISBANK": {
+  "iep": 0,
+  "gap_pct": 0.72,
+  "prev_close": 1380.1,
+  "volume": 0,
+  "buy_qty": 39416.0,
+  "sell_qty": 90299.0,
+  "buy_sell_ratio": 0.44,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "POLICYBZR": {
+  "iep": 0,
+  "gap_pct": 0.72,
+  "prev_close": 1186.5,
+  "volume": 0,
+  "buy_qty": 20140.0,
+  "sell_qty": 70840.0,
+  "buy_sell_ratio": 0.28,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "POWERGRID": {
+  "iep": 0,
+  "gap_pct": 0.67,
+  "prev_close": 268.2,
+  "volume": 0,
+  "buy_qty": 111659.0,
+  "sell_qty": 358722.0,
+  "buy_sell_ratio": 0.31,
+  "time": "30-Nov-2026 09:07:40"
+ },
+ "JSWSTEEL": {
+  "iep": 0,
+  "gap_pct": 0.66,
+  "prev_close": 1321.2,
+  "volume": 0,
+  "buy_qty": 11568.0,
+  "sell_qty": 37387.0,
+  "buy_sell_ratio": 0.31,
+  "time": "30-Nov-2026 09:07:37"
+ },
+ "SAIL": {
+  "iep": 0,
+  "gap_pct": 0.64,
+  "prev_close": 163.95,
+  "volume": 0,
+  "buy_qty": 125808.0,
+  "sell_qty": 253892.0,
+  "buy_sell_ratio": 0.5,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "APOLLOHOSP": {
+  "iep": 0,
+  "gap_pct": 0.62,
+  "prev_close": 9128,
+  "volume": 0,
+  "buy_qty": 3524.0,
+  "sell_qty": 4272.0,
+  "buy_sell_ratio": 0.82,
+  "time": "30-Nov-2026 09:07:30"
+ },
+ "BEL": {
+  "iep": 0,
+  "gap_pct": 0.62,
+  "prev_close": 411.45,
+  "volume": 0,
+  "buy_qty": 319889.0,
+  "sell_qty": 929289.0,
+  "buy_sell_ratio": 0.34,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ETERNAL": {
+  "iep": 0,
+  "gap_pct": 0.62,
+  "prev_close": 363,
+  "volume": 0,
+  "buy_qty": 157813.0,
+  "sell_qty": 484454.0,
+  "buy_sell_ratio": 0.33,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HINDUNILVR": {
+  "iep": 0,
+  "gap_pct": 0.6,
+  "prev_close": 2117.2,
+  "volume": 0,
+  "buy_qty": 12282.0,
+  "sell_qty": 35152.0,
+  "buy_sell_ratio": 0.35,
+  "time": "30-Nov-2026 09:07:34"
+ },
+ "KOTAKBANK": {
+  "iep": 0,
+  "gap_pct": 0.6,
+  "prev_close": 500,
+  "volume": 0,
+  "buy_qty": 70251.0,
+  "sell_qty": 114193.0,
+  "buy_sell_ratio": 0.62,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BHEL": {
+  "iep": 0,
+  "gap_pct": 0.58,
+  "prev_close": 421.95,
+  "volume": 0,
+  "buy_qty": 45348.0,
+  "sell_qty": 267046.0,
+  "buy_sell_ratio": 0.17,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "EICHERMOT": {
+  "iep": 0,
+  "gap_pct": 0.58,
+  "prev_close": 8003.5,
+  "volume": 0,
+  "buy_qty": 4456.0,
+  "sell_qty": 11105.0,
+  "buy_sell_ratio": 0.4,
+  "time": "30-Nov-2026 09:07:37"
+ },
+ "CANBK": {
+  "iep": 0,
+  "gap_pct": 0.56,
+  "prev_close": 131.11,
+  "volume": 0,
+  "buy_qty": 328583.0,
+  "sell_qty": 2831288.0,
+  "buy_sell_ratio": 0.12,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "TECHM": {
+  "iep": 0,
+  "gap_pct": 0.55,
+  "prev_close": 1813.9,
+  "volume": 0,
+  "buy_qty": 28024.0,
+  "sell_qty": 47693.0,
+  "buy_sell_ratio": 0.59,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "TCS": {
+  "iep": 0,
+  "gap_pct": 0.52,
+  "prev_close": 2572.5,
+  "volume": 0,
+  "buy_qty": 36085.0,
+  "sell_qty": 73506.0,
+  "buy_sell_ratio": 0.49,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HCLTECH": {
+  "iep": 0,
+  "gap_pct": 0.48,
+  "prev_close": 1424.1,
+  "volume": 0,
+  "buy_qty": 22268.0,
+  "sell_qty": 61141.0,
+  "buy_sell_ratio": 0.36,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "RELIANCE": {
+  "iep": 0,
+  "gap_pct": 0.46,
+  "prev_close": 1382.6,
+  "volume": 0,
+  "buy_qty": 176104.0,
+  "sell_qty": 571170.0,
+  "buy_sell_ratio": 0.31,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "AUBANK": {
+  "iep": 0,
+  "gap_pct": 0.41,
+  "prev_close": 984.85,
+  "volume": 0,
+  "buy_qty": 9475.0,
+  "sell_qty": 13615.0,
+  "buy_sell_ratio": 0.7,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "ADANIENT": {
+  "iep": 0,
+  "gap_pct": 0.37,
+  "prev_close": 2640.4,
+  "volume": 0,
+  "buy_qty": 13115.0,
+  "sell_qty": 48422.0,
+  "buy_sell_ratio": 0.27,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "TRENT": {
+  "iep": 0,
+  "gap_pct": 0.37,
+  "prev_close": 3273,
+  "volume": 0,
+  "buy_qty": 10558.0,
+  "sell_qty": 31816.0,
+  "buy_sell_ratio": 0.33,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "DIVISLAB": {
+  "iep": 0,
+  "gap_pct": 0.35,
+  "prev_close": 11560,
+  "volume": 0,
+  "buy_qty": 13425.0,
+  "sell_qty": 4013.0,
+  "buy_sell_ratio": 3.35,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "RECLTD": {
+  "iep": 0,
+  "gap_pct": 0.34,
+  "prev_close": 295.05,
+  "volume": 0,
+  "buy_qty": 88930.0,
+  "sell_qty": 243007.0,
+  "buy_sell_ratio": 0.37,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BAJAJFINSV": {
+  "iep": 0,
+  "gap_pct": 0.32,
+  "prev_close": 1849,
+  "volume": 0,
+  "buy_qty": 19836.0,
+  "sell_qty": 14522.0,
+  "buy_sell_ratio": 1.37,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "PNB": {
+  "iep": 0,
+  "gap_pct": 0.31,
+  "prev_close": 146.5,
+  "volume": 0,
+  "buy_qty": 157491.0,
+  "sell_qty": 500009.0,
+  "buy_sell_ratio": 0.31,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "MPHASIS": {
+  "iep": 0,
+  "gap_pct": 0.28,
+  "prev_close": 2441.2,
+  "volume": 0,
+  "buy_qty": 3571.0,
+  "sell_qty": 8804.0,
+  "buy_sell_ratio": 0.41,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "DLF": {
+  "iep": 0,
+  "gap_pct": 0.25,
+  "prev_close": 805.45,
+  "volume": 0,
+  "buy_qty": 11446.0,
+  "sell_qty": 41262.0,
+  "buy_sell_ratio": 0.28,
+  "time": "30-Nov-2026 09:07:36"
+ },
+ "IDFCFIRSTB": {
+  "iep": 0,
+  "gap_pct": 0.23,
+  "prev_close": 86.8,
+  "volume": 0,
+  "buy_qty": 411641.0,
+  "sell_qty": 1305196.0,
+  "buy_sell_ratio": 0.32,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "TVSMOTOR": {
+  "iep": 0,
+  "gap_pct": 0.22,
+  "prev_close": 4526.5,
+  "volume": 0,
+  "buy_qty": 5168.0,
+  "sell_qty": 8510.0,
+  "buy_sell_ratio": 0.61,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "TITAN": {
+  "iep": 0,
+  "gap_pct": 0.14,
+  "prev_close": 4675.3,
+  "volume": 0,
+  "buy_qty": 12171.0,
+  "sell_qty": 26448.0,
+  "buy_sell_ratio": 0.46,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "SBIN": {
+  "iep": 0,
+  "gap_pct": 0.1,
+  "prev_close": 1123.9,
+  "volume": 0,
+  "buy_qty": 119800.0,
+  "sell_qty": 221383.0,
+  "buy_sell_ratio": 0.54,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "LT": {
+  "iep": 0,
+  "gap_pct": 0.09,
+  "prev_close": 4108.5,
+  "volume": 0,
+  "buy_qty": 22554.0,
+  "sell_qty": 63555.0,
+  "buy_sell_ratio": 0.35,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HAL": {
+  "iep": 0,
+  "gap_pct": 0.06,
+  "prev_close": 5074,
+  "volume": 0,
+  "buy_qty": 14943.0,
+  "sell_qty": 39916.0,
+  "buy_sell_ratio": 0.37,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "PFC": {
+  "iep": 0,
+  "gap_pct": 0.06,
+  "prev_close": 327.8,
+  "volume": 0,
+  "buy_qty": 163352.0,
+  "sell_qty": 183076.0,
+  "buy_sell_ratio": 0.89,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "BANKBARODA": {
+  "iep": 0,
+  "gap_pct": 0.04,
+  "prev_close": 274.9,
+  "volume": 0,
+  "buy_qty": 71664.0,
+  "sell_qty": 383598.0,
+  "buy_sell_ratio": 0.19,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "CHOLAFIN": {
+  "iep": 0,
+  "gap_pct": 0.03,
+  "prev_close": 1802,
+  "volume": 0,
+  "buy_qty": 3102.0,
+  "sell_qty": 24961.0,
+  "buy_sell_ratio": 0.12,
+  "time": "30-Nov-2026 09:07:36"
+ },
+ "NTPC": {
+  "iep": 0,
+  "gap_pct": 0.03,
+  "prev_close": 319.75,
+  "volume": 0,
+  "buy_qty": 78622.0,
+  "sell_qty": 245834.0,
+  "buy_sell_ratio": 0.32,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "CIPLA": {
+  "iep": 0,
+  "gap_pct": 0.01,
+  "prev_close": 1439.9,
+  "volume": 0,
+  "buy_qty": 6387.0,
+  "sell_qty": 19171.0,
+  "buy_sell_ratio": 0.33,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "IOC": {
+  "iep": 0,
+  "gap_pct": 0.01,
+  "prev_close": 144.21,
+  "volume": 0,
+  "buy_qty": 195141.0,
+  "sell_qty": 551211.0,
+  "buy_sell_ratio": 0.35,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "MARUTI": {
+  "iep": 0,
+  "gap_pct": 0.01,
+  "prev_close": 13765,
+  "volume": 0,
+  "buy_qty": 2351.0,
+  "sell_qty": 8599.0,
+  "buy_sell_ratio": 0.27,
+  "time": "30-Nov-2026 09:07:33"
+ },
+ "COALINDIA": {
+  "iep": 0,
+  "gap_pct": 0.0,
+  "prev_close": 388.85,
+  "volume": 0,
+  "buy_qty": 181166.0,
+  "sell_qty": 398019.0,
+  "buy_sell_ratio": 0.46,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "DRREDDY": {
+  "iep": 0,
+  "gap_pct": 0.0,
+  "prev_close": 1381.7,
+  "volume": 0,
+  "buy_qty": 6319.0,
+  "sell_qty": 18528.0,
+  "buy_sell_ratio": 0.34,
+  "time": "30-Nov-2026 09:07:36"
+ },
+ "GAIL": {
+  "iep": 0,
+  "gap_pct": 0.0,
+  "prev_close": 185,
+  "volume": 0,
+  "buy_qty": 51602.0,
+  "sell_qty": 255083.0,
+  "buy_sell_ratio": 0.2,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ONGC": {
+  "iep": 0,
+  "gap_pct": 0.0,
+  "prev_close": 224.31,
+  "volume": 0,
+  "buy_qty": 222701.0,
+  "sell_qty": 1024050.0,
+  "buy_sell_ratio": 0.22,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ASIANPAINT": {
+  "iep": 0,
+  "gap_pct": -0.1,
+  "prev_close": 2532.6,
+  "volume": 0,
+  "buy_qty": 6080.0,
+  "sell_qty": 22624.0,
+  "buy_sell_ratio": 0.27,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "BRITANNIA": {
+  "iep": 0,
+  "gap_pct": -0.1,
+  "prev_close": 5065,
+  "volume": 0,
+  "buy_qty": 2084.0,
+  "sell_qty": 4377.0,
+  "buy_sell_ratio": 0.48,
+  "time": "30-Nov-2026 09:07:38"
+ },
+ "PERSISTENT": {
+  "iep": 0,
+  "gap_pct": -0.32,
+  "prev_close": 6320,
+  "volume": 0,
+  "buy_qty": 4637.0,
+  "sell_qty": 16078.0,
+  "buy_sell_ratio": 0.29,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "ITC": {
+  "iep": 0,
+  "gap_pct": -0.49,
+  "prev_close": 304.7,
+  "volume": 0,
+  "buy_qty": 244083.0,
+  "sell_qty": 654696.0,
+  "buy_sell_ratio": 0.37,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "HINDALCO": {
+  "iep": 0,
+  "gap_pct": -0.54,
+  "prev_close": 923,
+  "volume": 0,
+  "buy_qty": 75892.0,
+  "sell_qty": 103377.0,
+  "buy_sell_ratio": 0.73,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "NATIONALUM": {
+  "iep": 0,
+  "gap_pct": -0.54,
+  "prev_close": 304.55,
+  "volume": 0,
+  "buy_qty": 85098.0,
+  "sell_qty": 199362.0,
+  "buy_sell_ratio": 0.43,
+  "time": "30-Nov-2026 09:07:39"
+ },
+ "GRASIM": {
+  "iep": 0,
+  "gap_pct": -0.74,
+  "prev_close": 3124.2,
+  "volume": 0,
+  "buy_qty": 4992.0,
+  "sell_qty": 30984.0,
+  "buy_sell_ratio": 0.16,
+  "time": "30-Nov-2026 09:07:37"
+ },
+ "NESTLEIND": {
+  "iep": 0,
+  "gap_pct": -0.91,
+  "prev_close": 1317,
+  "volume": 0,
+  "buy_qty": 25230.0,
+  "sell_qty": 31892.0,
+  "buy_sell_ratio": 0.79,
+  "time": "30-Nov-2026 09:07:39"
+ }
+}

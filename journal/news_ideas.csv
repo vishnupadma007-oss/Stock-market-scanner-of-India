@@ -410,3 +410,6 @@ date,time,symbol,direction,confidence,source,priced_in
 2026-11-30,10:49,HDFCBANK,up,66,intel-news,largely priced in
 2026-11-30,12:11,DRREDDY,down,71,intel-news,not priced in
 2026-11-30,12:27,HAL,up,70,intel-news,not priced in
+2026-11-30,12:53,TECHM,down,64,intel-news,some pessimism priced in
+2026-11-30,15:07,SBIN,up,82,intel-news,partly priced in
+2026-11-30,15:09,KOTAKBANK,up,74,intel-news,partly priced in
