@@ -1,4 +1,6 @@
-streamlit
+streamlit>=1.37
 pandas
 pandas_ta
 requests
+yfinance
+plotly
